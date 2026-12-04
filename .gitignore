@@ -1,0 +1,16 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+
+# Backups do WordPress e arquivos grandes não vão para o GitHub
+*.zip
+*.sql
+*.sql.gz
+backup/
+wp-config.php
+.env
