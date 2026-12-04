@@ -21,16 +21,14 @@ Projeto de modernização do site **mundo4u.com.br** (agência de intercâmbio, 
 
 - **Local**: abra `prototipo/index.html` no navegador.
 - **Online (para apresentar)**: com o GitHub Pages ativado, fica em
-  `https://<seu-usuario>.github.io/mundo4u/prototipo/`
+  https://jfreg.github.io/mundo4u/prototipo/
 
-As fotos e o logo aparecem como espaços reservados com o nome do arquivo original.
-Para usar as imagens reais, coloque-as em `prototipo/img/` e troque os espaços reservados.
 
 ## Status
 
 - [x] Diagnóstico de velocidade da home
 - [x] Protótipo da nova home (desktop, adapta ao celular)
-- [ ] Imagens reais no protótipo
+- [x] Imagens reais no protótipo (WebP em `prototipo/img/`)
 - [ ] Aprovação do visual pela proprietária
 - [ ] Etapa 1: ganho rápido de velocidade no site atual
 - [ ] Modelos das páginas internas (destino, universidade, formulário)
